@@ -57,3 +57,5 @@ If you plan to reuse or reference this project in an interview, be ready to expl
 ## Screenshot
 
 See attached dashboard screenshot (Kolhapur weather view, dark theme).
+
+![Weather Forecasting Dashboard](./ss.png)
